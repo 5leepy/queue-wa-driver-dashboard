@@ -1,8 +1,9 @@
 # Antrean Driver WA — Real-Time Fleet Queue Dashboard
 
+**English** · [Bahasa Indonesia](./README.id.md)
+
 A real-time Progressive Web App (PWA) dashboard for monitoring electric taxi (Green SM) driver queues across pickup points (*pangkalan*), synced live with WhatsApp queue bots via WebSocket.
 
-- **Live App:** [driver-dashboard-sand.vercel.app](https://driver-dashboard-sand.vercel.app)
 - **Portfolio:** [nadir.my.id](https://nadir.my.id)
 - **Author:** [Nadir Nahdi (@5leepy)](https://github.com/5leepy)
 

@@ -1,34 +1,27 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Antrean Driver WA — Real-Time Fleet Queue Dashboard
 
-## Getting Started
+A real-time Progressive Web App (PWA) dashboard for monitoring electric taxi (Green SM) driver queues across pickup points (*pangkalan*), synced live with WhatsApp queue bots via WebSocket.
 
-First, run the development server:
+- **Live App:** [driver-dashboard-sand.vercel.app](https://driver-dashboard-sand.vercel.app)
+- **Portfolio:** [nadir.my.id](https://nadir.my.id)
+- **Author:** [Nadir Nahdi (@5leepy)](https://github.com/5leepy)
+
+## Key Ideas
+
+- **Live WebSocket Sync with Auto-Reconnect:** Streams real-time queue updates per POI with exponential-backoff reconnection and REST API hydration.
+- **Standby & Tandon Queue Views:** Clearly separates active `Standby` positions (highlighting #1 and #2 next-up) from overflow `Tandon` queues, complete with live wait-duration counters and rest-status indicators.
+- **Driver Hull Pinning:** Smart hull-number parser (`GT-1xxxx`) lets drivers pin and track their own position immediately on mobile.
+- **Installable Mobile PWA:** Lightweight dark interface built for drivers checking queue status from their phones on the road.
+
+## Stack
+
+- Next.js (App Router) + React
+- WebSocket + REST API
+- PWA (`manifest.json`) + `@vercel/analytics` + `@vercel/speed-insights`
+
+## Local Development
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
-
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
